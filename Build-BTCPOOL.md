@@ -1,4 +1,4 @@
-# 通过以下方法可在 CentOS 7 (x86_64) 中构建 BTCPool：
+* 通过以下方法可在 CentOS 7 (x86_64) 中构建 BTCPool：
 
 * 添加EPEL和Remi软件源：
 ```
